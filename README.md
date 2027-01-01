@@ -28,8 +28,14 @@ Academic Team Project – AIC
 
 ## Team Members
 - Mariyam Refas N
-- Monisha C
-- Other team members as listed in the project presentation
+- Mathumita s
+- Maheswari M 
+
+## Department
+Electronics and Communication Engineering
+
+## College
+M. Kumarasamy College of Engineering
 
 ## Limitation
 TDS measurement cannot directly identify or confirm microplastic contamination. Additional testing is required for microplastic-specific detection.
