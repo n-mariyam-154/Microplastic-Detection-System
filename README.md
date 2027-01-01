@@ -1,7 +1,7 @@
 # Microplastic Detection System
 
 ## About the Project
-This is an Arduino-based academic project focused on preliminary water quality monitoring using a TDS sensor.
+This is an Arduino-based water quality monitoring project developed as part of an AIC academic team project.
 
 ## Objective
 To develop a low-cost and portable water quality monitoring prototype using Arduino Uno.
@@ -15,7 +15,7 @@ To develop a low-cost and portable water quality monitoring prototype using Ardu
 - Battery Supply
 
 ## Working Principle
-The TDS sensor measures water conductivity-related properties and provides an analog signal to Arduino Uno. The Arduino processes the reading and displays the estimated TDS value on the LCD.
+The TDS sensor measures water conductivity-related properties. Arduino processes the sensor reading and displays the estimated TDS value on the LCD.
 
 ## Project Features
 - Real-time TDS value display
@@ -26,9 +26,10 @@ The TDS sensor measures water conductivity-related properties and provides an an
 ## Project Type
 Academic Team Project – AIC
 
-## Tools Used
-- Arduino IDE
-- Arduino Uno
+## Team Members
+- Mariyam Refas N
+- Monisha C
+- Other team members as listed in the project presentation
 
 ## Limitation
-TDS measurement cannot directly detect or confirm microplastic contamination. Additional testing methods are required for microplastic-specific identification.
+TDS measurement cannot directly identify or confirm microplastic contamination. Additional testing is required for microplastic-specific detection.
